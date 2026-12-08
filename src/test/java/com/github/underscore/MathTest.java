@@ -102,11 +102,11 @@ class MathTest {
         assertEquals("2.0", result14.toString());
         final Double result15 = U.average(new Double[] {1.0, 2.0, 3.0});
         assertEquals("2.0", result15.toString());
-        final Double result16 = U.average(new Float[] {(float) 1.0, (float) 2.0, (float) 3.0});
+        final Double result16 = U.average(new Float[] {1.0F, 2.0F, 3.0F});
         assertEquals("2.0", result16.toString());
         final Double result17 = U.average(new Short[] {1, 2, 3});
         assertEquals("2.0", result17.toString());
-        final Double result18 = U.average(new Long[] {(long) 1, (long) 2, (long) 3});
+        final Double result18 = U.average(new Long[] {1L, 2L, 3L});
         assertEquals("2.0", result18.toString());
         final Double result19 =
                 U.average(
@@ -200,7 +200,7 @@ class MathTest {
         assertEquals("12", resultFunc.toString());
         final Double result2 = U.sum(asList((double) 1, (double) 2, (double) 3));
         assertEquals("6.0", result2.toString());
-        final Float result3 = U.sum(asList((float) 1, (float) 2, (float) 3));
+        final Float result3 = U.sum(asList(1F, 2F, 3F));
         assertEquals("6.0", result3.toString());
         final Integer result4 = U.sum(asList(1, 2, 3));
         assertEquals("6", result4.toString());

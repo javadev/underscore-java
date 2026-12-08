@@ -60,6 +60,7 @@ import java.util.function.UnaryOperator;
  */
 @SuppressWarnings({
     "java:S106",
+    "java:S1695",
     "java:S2119",
     "java:S2143",
     "java:S2189",
@@ -2707,7 +2708,7 @@ public class Underscore<T> {
      */
     public static String uniquePassword() {
         final String[] passwords =
-                new String[] {
+                {
                     "ALKJVBPIQYTUIWEBVPQALZVKQRWORTUYOYISHFLKAJMZNXBVMNFGAHKJSDFALAPOQIERIUYTGSFGKMZNXBVJAHGFAKX",
                     "1234567890",
                     "qpowiealksdjzmxnvbfghsdjtreiuowiruksfhksajmzxncbvlaksjdhgqwetytopskjhfgvbcnmzxalksjdfhgbvzm",

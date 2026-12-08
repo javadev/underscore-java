@@ -534,7 +534,7 @@ class ChainingTest {
     @Test
     void chain7() {
         String[] words =
-                new String[] {"Gallinule", "Escambio", "Aciform", "Entortilation", "Extensibility"};
+                {"Gallinule", "Escambio", "Aciform", "Entortilation", "Extensibility"};
         int sum =
                 Underscore.chain(words)
                         .filter(w -> w.startsWith("E"))
