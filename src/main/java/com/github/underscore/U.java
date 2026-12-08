@@ -112,7 +112,7 @@ public class U<T> extends Underscore<T> {
 
     static {
         String[] deburredLetters =
-                new String[] {
+                {
                     "\u00c0", "A", "\u00c1", "A", "\u00c2", "A", "\u00c3", "A", "\u00c4", "A",
                     "\u00c5", "A", "\u00e0", "a", "\u00e1", "a", "\u00e2", "a", "\u00e3", "a",
                     "\u00e4", "a", "\u00e5", "a", "\u00c7", "C", "\u00e7", "c", "\u00d0", "D",
@@ -2526,26 +2526,6 @@ public class U<T> extends Underscore<T> {
 
     public List<List<T>> createPermutationWithRepetition(final int permutationLength) {
         return createPermutationWithRepetition((List<T>) value(), permutationLength);
-    }
-
-    protected static <T> List<T> newArrayList(final Iterable<T> iterable) {
-        return Underscore.newArrayList(iterable);
-    }
-
-    public static <T> String join(final Iterable<T> iterable, final String separator) {
-        return Underscore.join(iterable, separator);
-    }
-
-    public static <T> String joinToString(
-            final Iterable<T> iterable,
-            final String separator,
-            final String prefix,
-            final String postfix,
-            final int limit,
-            final String truncated,
-            final Function<T, String> transform) {
-        return Underscore.joinToString(
-                iterable, separator, prefix, postfix, limit, truncated, transform);
     }
 
     public static String toJson(Collection collection) {

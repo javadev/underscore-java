@@ -125,7 +125,7 @@ class FunctionsTest {
 
     @Test
     void throttle() {
-        final Integer[] counter = new Integer[] {0};
+        final Integer[] counter = {0};
         Supplier<Void> incr =
                 () -> {
                     counter[0]++;
@@ -162,7 +162,7 @@ class FunctionsTest {
 
     @Test
     void debounce() {
-        final Integer[] counter = new Integer[] {0};
+        final Integer[] counter = {0};
         Supplier<Void> incr =
                 () -> {
                     counter[0]++;
@@ -188,7 +188,7 @@ class FunctionsTest {
     */
     @Test
     void defer() {
-        final Integer[] counter = new Integer[] {0};
+        final Integer[] counter = {0};
         Underscore.defer(
                 (Supplier<Void>)
                         () -> {
@@ -366,7 +366,7 @@ class FunctionsTest {
 
     @Test
     void setTimeout() {
-        final Integer[] counter = new Integer[] {0};
+        final Integer[] counter = {0};
         Supplier<Void> incr =
                 () -> {
                     counter[0]++;
@@ -383,7 +383,7 @@ class FunctionsTest {
 
     @Test
     void clearTimeout() {
-        final Integer[] counter = new Integer[] {0};
+        final Integer[] counter = {0};
         Supplier<Void> incr =
                 () -> {
                     counter[0]++;
@@ -423,7 +423,7 @@ class FunctionsTest {
 
     @Test
     void clearInterval() {
-        final Integer[] counter = new Integer[] {0};
+        final Integer[] counter = {0};
         Supplier<Void> incr =
                 () -> {
                     counter[0]++;

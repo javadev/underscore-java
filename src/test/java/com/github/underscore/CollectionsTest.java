@@ -1668,7 +1668,7 @@ class CollectionsTest {
         assertEquals(4, resultObj);
         final int resultChain = Underscore.chain(asList(1, 2, 3, 4)).size();
         assertEquals(4, resultChain);
-        final int[] array = new int[] {1, 2, 3, 4, 5, 6};
+        final int[] array = {1, 2, 3, 4, 5, 6};
         Iterable<Integer> iterable =
                 () ->
                         new Iterator<>() {
