@@ -472,7 +472,7 @@ class UnderscoreTest {
 
     @Test
     void findLastWithCustomIterable() {
-        final int[] array = new int[] {1, 2, 3, 4, 5, 6};
+        final int[] array = {1, 2, 3, 4, 5, 6};
         Iterable<Integer> iterable =
                 () ->
                         new Iterator<>() {
@@ -851,31 +851,31 @@ class UnderscoreTest {
     @Test
     void testRemoveUtf8Bom() {
         // UTF-8 BOM: 0xEF,0xBB,0xBF == -17, -69, -65
-        byte[] withBom = new byte[] {-17, -69, -65, 1, 2, 3};
-        byte[] expected = new byte[] {1, 2, 3};
+        byte[] withBom = {-17, -69, -65, 1, 2, 3};
+        byte[] expected = {1, 2, 3};
         assertArrayEquals(expected, U.removeBom(withBom), "UTF-8 BOM should be removed");
     }
 
     @Test
     void testRemoveUtf16BeBom() {
         // UTF-16BE BOM: 0xFE,0xFF == -2, -1
-        byte[] withBom = new byte[] {-2, -1, 4, 5};
-        byte[] expected = new byte[] {4, 5};
+        byte[] withBom = {-2, -1, 4, 5};
+        byte[] expected = {4, 5};
         assertArrayEquals(expected, U.removeBom(withBom), "UTF-16BE BOM should be removed");
     }
 
     @Test
     void testRemoveUtf16LeBom() {
         // UTF-16LE BOM: 0xFF,0xFE == -1, -2
-        byte[] withBom = new byte[] {-1, -2, 9};
-        byte[] expected = new byte[] {9};
+        byte[] withBom = {-1, -2, 9};
+        byte[] expected = {9};
         assertArrayEquals(expected, U.removeBom(withBom), "UTF-16LE BOM should be removed");
     }
 
     @Test
     void testNotShortBytesNoBom() {
         // Less than 2 bytes (not possible to have BOM)
-        byte[] input = new byte[] {42};
+        byte[] input = {42};
         assertArrayEquals(
                 input, U.removeBom(input), "Short arrays with no BOM should be unchanged");
     }
@@ -883,21 +883,21 @@ class UnderscoreTest {
     @Test
     void testNoBomPresent() {
         // No BOM present
-        byte[] input = new byte[] {3, 5, 0, -1, -7};
+        byte[] input = {3, 5, 0, -1, -7};
         assertArrayEquals(input, U.removeBom(input), "Arrays without BOM should be unchanged");
     }
 
     @Test
     void testAlmostBomButNotEnoughBytes() {
         // only 2 bytes, not enough for UTF-8 BOM
-        byte[] input = new byte[] {-17, -69};
+        byte[] input = {-17, -69};
         assertArrayEquals(
                 input, U.removeBom(input), "Arrays with too few BOM bytes should be unchanged");
     }
 
     @Test
     void testPrefixSimilarButNotABom() {
-        byte[] input = new byte[] {-1, 0, 1};
+        byte[] input = {-1, 0, 1};
         assertArrayEquals(
                 input,
                 U.removeBom(input),

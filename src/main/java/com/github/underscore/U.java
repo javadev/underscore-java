@@ -1724,7 +1724,11 @@ public class U<T> extends Underscore<T> {
         final List<String> result = new ArrayList<>();
         final java.util.regex.Matcher matcher = RE_PROP_NAME.matcher(baseToString(string));
         while (matcher.find()) {
-            result.add(matcher.group(1) == null ? matcher.group(0) : matcher.group(1));
+            if (matcher.group(1) == null) {
+                result.add(matcher.group(0));
+            } else {
+                result.add(matcher.group(1));
+            }
         }
         return result;
     }

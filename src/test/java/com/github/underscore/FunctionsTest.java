@@ -219,7 +219,7 @@ class FunctionsTest {
     */
     @Test
     void once() {
-        final Integer[] counter = new Integer[] {0};
+        final Integer[] counter = {0};
         Supplier<Integer> incr =
                 () -> {
                     counter[0]++;
@@ -402,7 +402,7 @@ class FunctionsTest {
 
     @Test
     void setInterval() {
-        final Integer[] counter = new Integer[] {0};
+        final Integer[] counter = {0};
         Supplier<Void> incr =
                 () -> {
                     if (counter[0] < 4) {
