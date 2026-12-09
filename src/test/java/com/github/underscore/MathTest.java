@@ -230,7 +230,7 @@ class MathTest {
         assertEquals("6", result14.toString());
         final Double result15 = U.sum(new Double[] {1.0, 2.0, 3.0});
         assertEquals("6.0", result15.toString());
-        final Float result16 = U.sum(new Float[] {(float) 1.0, (float) 2.0, (float) 3.0});
+        final Float result16 = U.sum(new Float[] {1.0F, 2.0F, 3.0F});
         assertEquals("6.0", result16.toString());
         final Short result17 = U.sum(new Short[] {1, 2, 3});
         assertEquals("6", result17.toString());
