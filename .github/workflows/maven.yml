@@ -17,7 +17,9 @@ jobs:
         java: [11, 17, 21, 23, 24, 25, 27]
 
     steps:
-    - uses: actions/checkout@v5
+    - uses: actions/checkout@v7
+      with:
+        fetch-depth: 0
     - name: Set up JDK ${{ matrix.java }}
       uses: actions/setup-java@v5
       with:
@@ -31,7 +33,7 @@ jobs:
     name: Build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Set up JDK 21
